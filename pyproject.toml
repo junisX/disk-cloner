@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disk-cloner"
+version = "1.0.0"
+description = "Safe Windows raw physical disk cloning utility"
+readme = "README.md"
+requires-python = ">=3.12"
